@@ -1,8 +1,8 @@
-# G.V.C. · 陈云海
+# GVC
 
-I’m an undergraduate in Electronic Science and Technology at Shanghai Jiao Tong University. I’m interested in optoelectronic computing, machine learning, AI engineering, and embedded systems.
+I work on projects in optoelectronic computing, machine learning, AI engineering, and embedded systems.
 
-上海交通大学集成电路学院本科生，关注光电计算、机器学习、智能体与嵌入式系统。
+关注光电计算、机器学习、智能体与嵌入式系统，也整理可复现的项目实践。
 
 [Portfolio / 个人作品集](https://cyh29hao.github.io/) · [Selected presentations / 精选汇报](https://cyh29hao.github.io/?intro=0#presentations)
 
@@ -27,4 +27,4 @@ I’m an undergraduate in Electronic Science and Technology at Shanghai Jiao Ton
 - **[AI Agents in LLM R&D](https://github.com/Cyh29hao/ai-agent-rnd-course-project)** · Four-person team. I organized the framing and cases and delivered the talk and Q&A. 四人组，负责总体框架、案例取舍、主讲和答问。
 - **[Olfaction, VR & Virtual Senses](https://github.com/Cyh29hao/sjtu-olfaction-vr-2026)** · Eleven-person team. I led narrative coordination and integration. 11 人组总组长，负责主线、分工协调及合稿。
 
-[Email / 邮箱](mailto:cyh29hao@sjtu.edu.cn)
+
