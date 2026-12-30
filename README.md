@@ -4,7 +4,7 @@ I work on projects in optoelectronic computing, machine learning, AI engineering
 
 关注光电计算、机器学习、智能体与嵌入式系统，也整理可复现的项目实践。
 
-[Portfolio / 个人作品集](https://cyh29hao.github.io/) · [Selected presentations / 精选汇报](https://cyh29hao.github.io/?intro=0#presentations)
+[Portfolio / 个人作品集](https://cyh29hao.github.io/) · [Selected presentations / 精选汇报](https://cyh29hao.github.io/?intro=0#presentations) · [Project archive / 项目档案](https://cyh29hao.github.io/?intro=0#archive)
 
 ## Featured work / 代表作
 
@@ -27,4 +27,13 @@ I work on projects in optoelectronic computing, machine learning, AI engineering
 - **[AI Agents in LLM R&D](https://github.com/Cyh29hao/ai-agent-rnd-course-project)** · Four-person team. I organized the framing and cases and delivered the talk and Q&A. 四人组，负责总体框架、案例取舍、主讲和答问。
 - **[Olfaction, VR & Virtual Senses](https://github.com/Cyh29hao/sjtu-olfaction-vr-2026)** · Eleven-person team. I led narrative coordination and integration. 11 人组总组长，负责主线、分工协调及合稿。
 
+## Explore by direction / 按方向查找
 
+| Direction | Entry points |
+| --- | --- |
+| Optical computing & ML / 光电计算与机器学习 | [Ver11r reproducible release](https://github.com/Cyh29hao/D2NN-ViT-KD-Ver11r-Reproducible) · [Research notebooks and experiment history](https://github.com/Cyh29hao/My-own-D2NN-Research-Practices) |
+| Embedded & systems / 嵌入式与系统 | [Networked clock](https://github.com/Cyh29hao/Smart-Networked-Clock-System) · [ARM temperature sensing](https://github.com/Cyh29hao/ARM-based-temperature-sensing-and-transmission-project) |
+| Agent tools / 智能体工具 | [New Eight Honors](https://github.com/Cyh29hao/new-eight-honors-skill) · [Shuixian skill](https://github.com/Cyh29hao/shuixian-skill) |
+| Modeling & algorithms / 建模与算法 | [MATLAB engineering cases](https://github.com/Cyh29hao/Engineering-Modeling-and-Simulation-MATLAB-Cases) · [Historical C++ OI exercises](https://github.com/Cyh29hao/Interesting-algorithms-in-my-OI-journey) |
+
+Each repository documents its own scope, original evidence, and reproduction status. The current portfolio is the curated overview; the historical archives are retained for reference.
